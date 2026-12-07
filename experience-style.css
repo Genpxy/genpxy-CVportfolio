@@ -205,6 +205,27 @@ nav{flex:1;}
     text-align:center;
 }
 
+.exp-taggings{
+    display:flex;
+    flex-wrap:wrap;
+    gap:0.4rem;
+    margin-top:1.0rem;
+    margin-bottom: 0.5rem;
+    margin-left: 1.0rem;
+}
+
+.exp-tag{
+    font-size:0.62rem;
+    font-weight:500;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--slate);
+    background:var(--gold-light);
+    border:0.5px solid var(--gold-border);
+    padding:0.2rem 0.55rem;
+    border-radius:3px;
+}
+
 .exp-content{
     padding:1.8rem 2rem;
 }
